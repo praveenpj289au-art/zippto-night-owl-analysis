@@ -95,7 +95,7 @@ The dashboard includes six KPI cards, city-wise profitability, weekly experiment
 
 ### Live Dashboard Link
 
-Pending publication.
+https://app.powerbi.com/view?r=eyJrIjoiNmQyYzI0MjAtZWZkZC00MTMxLTk3YjMtYjA2ZWEyNzg3N2FkIiwidCI6IjZiYWI3NzY1LWMzODctNGQwZC05YmU3LTdmNTY3OTI1MTU5NCIsImMiOjEwfQ%3D%3D
 
 ## Project Reports
 
