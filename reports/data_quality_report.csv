@@ -1,0 +1,11 @@
+Metric,Before Cleaning,After Cleaning
+Total rows,340249,316981
+Exact duplicate rows,1133,0
+Duplicate order IDs,3702,0
+Missing order IDs,0,0
+Missing customer IDs,0,0
+Missing city values,0,0
+Missing promo codes,280899,0
+Missing delivered minutes,18921,0
+Unique cities,13,4
+Test orders,917,0

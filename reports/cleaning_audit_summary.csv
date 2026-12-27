@@ -1,0 +1,12 @@
+metric,count
+Raw rows,340249
+Raw UTC rows,102224
+Exact duplicates removed,1133
+City spellings corrected,102281
+Additional duplicates removed,2569
+Total duplicates removed,3702
+Test rows removed,900
+Missing promo codes labelled,277075
+Cancelled rows excluded,8661
+Cleaned delivered orders,316981
+Refund rows retained,10005
